@@ -26,10 +26,12 @@ An AI-powered multidisciplinary academic research assistant built with **Streaml
 ## 📁 Project Structure
 
 ```text
-ai-research-paper-analyzer/
-├── app.py               # Main Streamlit web application & report generators
-├── ai_analyzer.py       # Modular Gemini analysis, comparison & gap detection logic
-├── pdf_reader.py        # PDF text extraction and page-aware chunking utilities
-├── __init__.py          # Package initializer
-├── requirements.txt     # Python dependencies
-└── README.md            # Project documentation
+AI Research Paper/
+├── modules/
+│   ├── __init__.py          # Package initializer
+│   ├── ai_analyzer.py       # Modular Gemini analysis, comparison & gap detection logic
+│   └── pdf_reader.py        # PDF text extraction and page-aware chunking utilities
+├── app.py                   # Main Streamlit web application & report generators
+├── requirements.txt         # Python dependencies
+├── .env                     # Environment variables (not committed to GitHub)
+└── README.md                # Project documentation
